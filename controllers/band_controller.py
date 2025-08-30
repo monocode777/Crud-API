@@ -5,10 +5,10 @@ band_bp =Blueprint('band_bp',__name__)
 
 @band_bp.route('/bands', methods=['GET'])
 
-@app.route('/bands/<int:band_id>', methods=['GET'])
+@band_bp.route('/bands/<int:band_id>', methods=['GET'])
 
-@app.route('/bands', methods=['POST'])
+@band_bp.route('/bands', methods=['POST'])
 
-@app.route('/bands/<int:band_id>', methods=['PUT'])
+@band_bp.route('/bands/<int:band_id>', methods=['PUT'])
 
-@app.route('/bands/<int:band_id>', methods=['DELETE'])
+@band_bp.route('/bands/<int:band_id>', methods=['DELETE'])
